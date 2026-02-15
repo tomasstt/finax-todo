@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'BodyFont';
+  src: url('./assets/fonts/SF-Pro-Display-Medium.otf') format('ttf');
+  font-style: normal;
+  font-display: swap;
+}
+body {
+  font-family: 'BodyFont', sans-serif;
+}
+
+@keyframes drawLine {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.scribble-animate path {
+  animation: drawLine 5s ease forwards;
+}
